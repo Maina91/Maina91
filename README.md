@@ -33,15 +33,16 @@ I'm a full-stack engineer who builds **secure, high-volume fintech and e-commerc
 | 🔗 **Payments and identity** | M-Pesa (Daraja / STK Push), Smile ID and IPRS for KYC and national ID verification |
 | 🔐 **Secure applications** | RBAC, OWASP-aligned controls, encrypted APIs, secure session management |
 | ⚡ **Performance** | Query optimisation, indexing and caching |
+| 🤖 **AI agents** | Tool-using agents with LangChain and LangGraph, grounded in the user's own authenticated data rather than a copy of it |
 | 🏢 **Multi-tenancy** | Strict per-company data isolation, per-tenant payment credentials, signed webhooks |
 
 ## 🧰 Tech
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,react,nextjs,vue,tailwind,postgres,mysql,docker,nginx,git,github&perline=14" alt="PHP, Laravel, TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, PostgreSQL, MySQL, Docker, Nginx, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nodejs,express,python,react,nextjs,vue,tailwind,postgres,mysql,docker,nginx,git,github&perline=9" alt="PHP, Laravel, TypeScript, JavaScript, Node.js, Express, Python, React, Next.js, Vue, Tailwind CSS, PostgreSQL, MySQL, Docker, Nginx, Git, GitHub" />
 </p>
 
-<sub>Also: TanStack Start / Router / Query · Drizzle ORM · Vitest · REST API design · queues and background jobs</sub>
+<sub>Also: TanStack Start / Router / Query · Drizzle ORM · LangChain / LangGraph · Vitest · REST API design · queues and background jobs</sub>
 
 ## 🚀 Selected projects
 
@@ -73,6 +74,51 @@ I'm a full-stack engineer who builds **secure, high-volume fintech and e-commerc
     </td>
   </tr>
 </table>
+
+<sub>Also built, privately: an AI assistant for a financial-services portal that answers members' questions from their own live account data, holding no customer data or privileged credentials of its own.</sub>
+
+## 🌍 Public repositories
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Maina91/ai-support-agent">🧠 ai-support-agent</a></h3>
+      <sub><b>Node.js · TypeScript · LangChain · LangGraph</b></sub>
+      <br/><br/>
+      An autonomous customer-support agent with short- and long-term memory, tool use (APIs, SQL, email), Zod-validated function calling, self-evaluation, and a fallback to a human agent when confidence is low.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Maina91/smtp-tester">✉️ smtp-tester</a></h3>
+      <sub><b>React · Node.js · TypeScript</b></sub>
+      <br/><br/>
+      A tool for verifying SMTP credentials and delivery: TLS/SSL connection tests, test emails with attachments, detailed error reporting, and configurable CORS and rate limiting.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Maina91/daraja_api">💳 daraja_api</a></h3>
+      <sub><b>Node.js · Express</b></sub>
+      <br/><br/>
+      An M-Pesa Daraja API integration in Node.js and Express.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Maina91/XAUUSD_trading_bot">📈 XAUUSD_trading_bot</a></h3>
+      <sub><b>Python · Streamlit · MetaTrader 5</b></sub>
+      <br/><br/>
+      An experiment in multi-timeframe analysis (RSI, EMA, ATR) with LLM-assisted trade suggestions and a dashboard. A research project, not financial advice.
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More public repos</b> (Laravel applications and TanStack experiments)</summary>
+
+<br/>
+
+- Laravel apps: [clinic_management](https://github.com/Maina91/clinic_management), [appointment_management](https://github.com/Maina91/appointment_management), [school_timetable](https://github.com/Maina91/school_timetable), [real_estate](https://github.com/Maina91/real_estate), [filament_employees](https://github.com/Maina91/filament_employees)
+- TanStack Start and React experiments: [tanstack-dashboard](https://github.com/Maina91/tanstack-dashboard), [micro-frontend-onboarding](https://github.com/Maina91/micro-frontend-onboarding), [job-market-analytics](https://github.com/Maina91/job-market-analytics), [page-scraper](https://github.com/Maina91/page-scraper)
+
+</details>
 
 ## 🧭 How I work
 
